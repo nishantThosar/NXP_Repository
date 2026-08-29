@@ -1,0 +1,15 @@
+# Ignore MCUXpresso workspace configuration and logs
+.metadata/
+.mcuxpressoide_packages_support/
+*TAD_logs/
+
+# Ignore build outputs inside your project folders
+Debug/
+Release/
+*.o
+*.obj
+*.elf
+*.axf
+*.bin
+*.hex
+*.map
